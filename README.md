@@ -1,4 +1,6 @@
 # Confs.ai MCP Server & Agent Skill
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mimeticinc-confs-ai-mcp-8717b874/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mimeticinc-confs-ai-mcp-8717b874)
+
 
 Public, zero-auth Streamable HTTP MCP server, Claude Code plugin, and portable Agent Skill for [Confs.ai](https://confs.ai) — search curated AI, tech, founder, investor, crypto, bio, robotics, security, and growth events across 33 cities, browse marquee conferences, download `.ics` calendar invites, and submit event listings.
 
