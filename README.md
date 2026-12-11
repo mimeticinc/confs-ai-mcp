@@ -41,7 +41,26 @@ gemini extensions install https://github.com/mimeticinc/confs-gemini-extension
 codex mcp add confs-ai --url https://confs.ai/mcp
 ```
 
-### Manual JSON Config (Claude Desktop, Cursor, Windsurf, Cline, Zed)
+### npm Package (`npx confs-ai`) — Stdio MCP Bridge & Terminal CLI
+Works with any stdio-only MCP client (Claude Desktop, Cline, Zed, etc.) with zero dependencies:
+```json
+{
+  "mcpServers": {
+    "confs-ai": {
+      "command": "npx",
+      "args": ["-y", "confs-ai"]
+    }
+  }
+}
+```
+Or query Confs.ai directly from your terminal:
+```bash
+npx confs-ai week sf ai
+npx confs-ai search deepmind --city sf
+npx confs-ai conferences ai
+```
+
+### Manual JSON Config (Streamable HTTP — Claude Desktop, Cursor, Windsurf, Cline, Zed)
 ```json
 {
   "mcpServers": {
