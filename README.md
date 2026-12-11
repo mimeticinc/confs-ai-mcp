@@ -101,6 +101,12 @@ Prefer plain HTTP without MCP?
 - Submit: `POST https://confs.ai/api/events/submit`
 - Agent index: [`https://confs.ai/llms.txt`](https://confs.ai/llms.txt) · [`https://confs.ai/llms-full.txt`](https://confs.ai/llms-full.txt)
 
+## Try Online on Glama
+
+Browse Confs.ai's tools, check its Tool Definition Quality Score (Grade A), or test it live in your browser with [Glama MCP Inspector](https://glama.ai/mcp/inspector):
+- [Glama Server Listing](https://glama.ai/mcp/servers/mimeticinc/confs-ai-mcp)
+- [Glama Remote Connector (`ai.confs/confs-ai`)](https://glama.ai/mcp/connectors/ai.confs/confs-ai)
+
 ## License
 
 MIT
