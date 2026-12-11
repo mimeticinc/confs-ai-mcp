@@ -1,0 +1,27 @@
+{
+  "name": "confs-ai",
+  "owner": {
+    "name": "Confs.ai",
+    "url": "https://confs.ai"
+  },
+  "metadata": {
+    "description": "Official Confs.ai plugin & skill marketplace for searching curated AI/tech events across 33 cities and submitting listings."
+  },
+  "plugins": [
+    {
+      "name": "confs-ai",
+      "source": "./",
+      "description": "Search curated AI, tech, founder & investor events across 33 cities, grab .ics calendar invites, and submit events via the public Confs.ai MCP server.",
+      "version": "1.1.0",
+      "category": "productivity",
+      "homepage": "https://confs.ai/events/ai",
+      "keywords": [
+        "confs.ai",
+        "ai-events",
+        "conferences",
+        "meetups",
+        "mcp"
+      ]
+    }
+  ]
+}
