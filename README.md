@@ -2,6 +2,7 @@
 
 Public, zero-auth Streamable HTTP MCP server, Claude Code plugin, and portable Agent Skill for [Confs.ai](https://confs.ai) — search curated AI, tech, founder, investor, crypto, bio, robotics, security, and growth events across 33 cities, browse marquee conferences, download `.ics` calendar invites, and submit event listings.
 
+- **Install & Docs Hub:** [`https://confs.ai/agents`](https://confs.ai/agents)
 - **MCP Endpoint:** `https://confs.ai/mcp` (Streamable HTTP, no API key or OAuth required)
 - **Official MCP Registry:** [`ai.confs/confs-ai`](https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.confs)
 - **OpenAPI 3.1 Spec:** [`https://confs.ai/openapi.json`](https://confs.ai/openapi.json)
