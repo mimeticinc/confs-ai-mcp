@@ -5,7 +5,7 @@
   "description": "Zero-auth MCP server (stdio bridge) and CLI for Confs.ai — search curated AI, tech, founder & investor events across 33 cities, grab .ics invites, and submit listings.",
   "type": "module",
   "bin": {
-    "confs-ai": "./bin/confs-ai.mjs"
+    "confs-ai": "bin/confs-ai.mjs"
   },
   "files": [
     "bin/confs-ai.mjs",
